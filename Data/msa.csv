@@ -1,0 +1,423 @@
+AREA,AREA_NAME,N,r
+11260,"Anchorage, AK",173420,670
+21820,"Fairbanks, AK",36650,80
+11500,"Anniston-Oxford-Jacksonville, AL",43110,50
+12220,"Auburn-Opelika, AL",56410,70
+13820,"Birmingham-Hoover, AL",504290,2360
+19300,"Daphne-Fairhope-Foley, AL",71190,210
+19460,"Decatur, AL",52310,40
+20020,"Dothan, AL",56400,100
+22520,"Florence-Muscle Shoals, AL",53450,80
+23460,"Gadsden, AL",35630,50
+26620,"Huntsville, AL",222080,510
+33660,"Mobile, AL",172750,640
+33860,"Montgomery, AL",164610,980
+46220,"Tuscaloosa, AL",100100,240
+22220,"Fayetteville-Springdale-Rogers, AR-MO",239920,600
+22900,"Fort Smith, AR-OK",107840,150
+26300,"Hot Springs, AR",35400,
+27860,"Jonesboro, AR",54890,70
+30780,"Little Rock-North Little Rock-Conway, AR",347590,1530
+38220,"Pine Bluff, AR",30960,40
+22380,"Flagstaff, AZ",60810,
+29420,"Lake Havasu City-Kingman, AZ",47430,100
+38060,"Phoenix-Mesa-Scottsdale, AZ",1980010,7630
+39140,"Prescott, AZ",61560,
+43420,"Sierra Vista-Douglas, AZ",32000,50
+46060,"Tucson, AZ",364930,1230
+49740,"Yuma, AZ",60430,80
+11244,"Anaheim-Santa Ana-Irvine, CA Metropolitan Division",1616210,7700
+12540,"Bakersfield, CA",303620,540
+17020,"Chico, CA",80110,140
+20940,"El Centro, CA",60240,100
+23420,"Fresno, CA",372770,1310
+25260,"Hanford-Corcoran, CA",42140,60
+31084,"Los Angeles-Long Beach-Glendale, CA Metropolitan Division",4430840,27210
+31460,"Madera, CA",43730,
+32900,"Merced, CA",69200,
+33700,"Modesto, CA",181330,320
+34900,"Napa, CA",72870,180
+36084,"Oakland-Hayward-Berkeley, CA Metropolitan Division",1138240,4640
+37100,"Oxnard-Thousand Oaks-Ventura, CA",309860,1200
+39820,"Redding, CA",64640,160
+40140,"Riverside-San Bernardino-Ontario, CA",1435200,2730
+40900,"Sacramento--Roseville--Arden-Arcade, CA",960180,5460
+41500,"Salinas, CA",171870,300
+41740,"San Diego-Carlsbad, CA",1433340,7330
+41884,"San Francisco-Redwood City-South San Francisco, CA Metropolitan Division",1116390,11580
+41940,"San Jose-Sunnyvale-Santa Clara, CA",1089070,5470
+42020,"San Luis Obispo-Paso Robles-Arroyo Grande, CA",116630,130
+42034,"San Rafael, CA Metropolitan Division",114820,560
+42100,"Santa Cruz-Watsonville, CA",97370,250
+42200,"Santa Maria-Santa Barbara, CA",185530,420
+42220,"Santa Rosa, CA",202410,490
+44700,"Stockton-Lodi, CA",242740,490
+46700,"Vallejo-Fairfield, CA",136020,210
+47300,"Visalia-Porterville, CA",152430,180
+49700,"Yuba City, CA",42770,
+14500,"Boulder, CO",178460,770
+17820,"Colorado Springs, CO",274870,590
+19740,"Denver-Aurora-Lakewood, CO",1443130,8480
+22660,"Fort Collins, CO",154510,330
+24300,"Grand Junction, CO",59580,240
+24540,"Greeley, CO",97180,170
+39380,"Pueblo, CO",59750,100
+71950,"Bridgeport-Stamford-Norwalk, CT",415670,2250
+72850,"Danbury, CT",78660,190
+73450,"Hartford-West Hartford-East Hartford, CT",581750,3050
+75700,"New Haven, CT",273160,1050
+76450,"Norwich-New London-Westerly, CT-RI",127780,160
+78700,"Waterbury, CT",68260,210
+47894,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metropolitan Division",2519220,42010
+20100,"Dover, DE",63290,190
+48864,"Wilmington, DE-MD-NJ Metropolitan Division",347070,2110
+15980,"Cape Coral-Fort Myers, FL",258370,820
+18880,"Crestview-Fort Walton Beach-Destin, FL",106850,340
+19660,"Deltona-Daytona Beach-Ormond Beach, FL",192010,740
+22744,"Fort Lauderdale-Pompano Beach-Deerfield Beach, FL Metropolitan Division",819050,6020
+23540,"Gainesville, FL",131830,590
+26140,"Homosassa Springs, FL",32220,
+27260,"Jacksonville, FL",668140,3030
+29460,"Lakeland-Winter Haven, FL",214340,670
+33124,"Miami-Miami Beach-Kendall, FL Metropolitan Division",1139100,9860
+34940,"Naples-Immokalee-Marco Island, FL",142480,650
+35840,"North Port-Sarasota-Bradenton, FL",289580,1430
+36100,"Ocala, FL",100260,280
+36740,"Orlando-Kissimmee-Sanford, FL",1209250,5300
+37340,"Palm Bay-Melbourne-Titusville, FL",206760,640
+37460,"Panama City, FL",80480,200
+37860,"Pensacola-Ferry Pass-Brent, FL",169930,730
+38940,"Port St. Lucie, FL",141190,520
+39460,"Punta Gorda, FL",46530,230
+42680,"Sebastian-Vero Beach, FL",50590,220
+42700,"Sebring, FL",25610,50
+45220,"Tallahassee, FL",168720,2240
+45300,"Tampa-St. Petersburg-Clearwater, FL",1280170,7560
+45540,"The Villages, FL",26170,70
+48424,"West Palm Beach-Boca Raton-Delray Beach, FL Metropolitan Division",603230,4720
+10500,"Albany, GA",60720,200
+12020,"Athens-Clarke County, GA",86140,240
+12060,"Atlanta-Sandy Springs-Roswell, GA",2619440,14190
+12260,"Augusta-Richmond County, GA-SC",218410,420
+15260,"Brunswick, GA",41140,180
+17980,"Columbus, GA-AL",113410,310
+19140,"Dalton, GA",65890,110
+23580,"Gainesville, GA",84620,150
+25980,"Hinesville, GA",17340,40
+31420,"Macon, GA",98750,370
+40660,"Rome, GA",37070,100
+42340,"Savannah, GA",170620,520
+46660,"Valdosta, GA",53290,120
+47580,"Warner Robins, GA",69530,120
+27980,"Kahului-Wailuku-Lahaina, HI",74120,80
+46520,"Urban Honolulu, HI",460520,1870
+11180,"Ames, IA",43960,90
+16300,"Cedar Rapids, IA",140640,430
+19340,"Davenport-Moline-Rock Island, IA-IL",181490,490
+19780,"Des Moines-West Des Moines, IA",363420,1520
+20220,"Dubuque, IA",57150,80
+26980,"Iowa City, IA",92010,190
+43580,"Sioux City, IA-NE-SD",84630,180
+47940,"Waterloo-Cedar Falls, IA",88160,150
+14260,"Boise City, ID",308170,1230
+17660,"Coeur d'Alene, ID",59700,150
+26820,"Idaho Falls, ID",64860,160
+30300,"Lewiston, ID-WA",26820,50
+38540,"Pocatello, ID",33260,90
+14010,"Bloomington, IL",89000,820
+16060,"Carbondale-Marion, IL",52370,170
+16580,"Champaign-Urbana, IL",99030,330
+16974,"Chicago-Naperville-Arlington Heights, IL Metropolitan Division",3662390,23290
+19180,"Danville, IL",26120,90
+19500,"Decatur, IL",48870,130
+20994,"Elgin, IL Metropolitan Division",251840,640
+28100,"Kankakee, IL",44000,60
+29404,"Lake County-Kenosha County, IL-WI Metropolitan Division",406720,980
+37900,"Peoria, IL",170630,540
+40420,"Rockford, IL",143470,260
+44100,"Springfield, IL",106710,530
+14020,"Bloomington, IN",68210,250
+18020,"Columbus, IN",48960,
+21140,"Elkhart-Goshen, IN",127200,160
+21780,"Evansville, IN-KY",153740,350
+23060,"Fort Wayne, IN",213660,550
+23844,"Gary, IN Metropolitan Division",268730,820
+26900,"Indianapolis-Carmel-Anderson, IN",1029390,4290
+29020,"Kokomo, IN",39430,60
+29200,"Lafayette-West Lafayette, IN",91980,140
+33140,"Michigan City-La Porte, IN",39590,60
+34620,"Muncie, IN",46240,80
+43780,"South Bend-Mishawaka, IN-MI",134230,320
+45460,"Terre Haute, IN",67380,180
+29940,"Lawrence, KS",49520,90
+31740,"Manhattan, KS",37660,60
+45820,"Topeka, KS",109400,630
+48620,"Wichita, KS",296330,740
+14540,"Bowling Green, KY",74020,220
+21060,"Elizabethtown-Fort Knox, KY",53810,130
+30460,"Lexington-Fayette, KY",272410,950
+31140,"Louisville/Jefferson County, KY-IN",646670,1950
+36980,"Owensboro, KY",50520,100
+10780,"Alexandria, LA",60460,190
+12940,"Baton Rouge, LA",392000,1410
+25220,"Hammond, LA",42700,130
+26380,"Houma-Thibodaux, LA",84000,180
+29180,"Lafayette, LA",196240,760
+29340,"Lake Charles, LA",111890,310
+33740,"Monroe, LA",77070,170
+35380,"New Orleans-Metairie, LA",552840,2810
+43340,"Shreveport-Bossier City, LA",174330,480
+70900,"Barnstable Town, MA",103120,260
+71654,"Boston-Cambridge-Newton, MA NECTA Division",1839740,13460
+72104,"Brockton-Bridgewater-Easton, MA NECTA Division",80030,190
+73104,"Framingham, MA NECTA Division",172890,530
+73604,"Haverhill-Newburyport-Amesbury Town, MA-NH NECTA Division",66310,70
+74204,"Lawrence-Methuen Town-Salem, MA-NH NECTA Division",82010,160
+74500,"Leominster-Gardner, MA",50600,70
+74804,"Lowell-Billerica-Chelmsford, MA-NH NECTA Division",155600,420
+74854,"Lynn-Saugus-Marblehead, MA NECTA Division",43070,130
+75550,"New Bedford, MA",65490,90
+76524,"Peabody-Salem-Beverly, MA NECTA Division",95050,420
+76600,"Pittsfield, MA",39900,90
+78100,"Springfield, MA-CT",328300,
+78254,"Taunton-Middleborough-Norton, MA NECTA Division",59460,180
+79600,"Worcester, MA-CT",281770,610
+12580,"Baltimore-Columbia-Towson, MD",1360320,7310
+15680,"California-Lexington Park, MD",45460,90
+19060,"Cumberland, MD-WV",37220,60
+25180,"Hagerstown-Martinsburg, MD-WV",102640,230
+41540,"Salisbury, MD-DE",157980,320
+43524,"Silver Spring-Frederick-Rockville, MD Metropolitan Division",584310,2860
+70750,"Bangor, ME",64450,170
+74650,"Lewiston-Auburn, ME",50140,140
+76750,"Portland-South Portland, ME",203740,870
+11460,"Ann Arbor, MI",213990,490
+12980,"Battle Creek, MI",55980,90
+13020,"Bay City, MI",34100,70
+19804,"Detroit-Dearborn-Livonia, MI Metropolitan Division",735090,2710
+22420,"Flint, MI",138240,360
+24340,"Grand Rapids-Wyoming, MI",551620,1300
+27100,"Jackson, MI",59280,90
+28020,"Kalamazoo-Portage, MI",139130,420
+29620,"Lansing-East Lansing, MI",215080,1040
+33220,"Midland, MI",34730,70
+33780,"Monroe, MI",38290,40
+34740,"Muskegon, MI",61690,110
+35660,"Niles-Benton Harbor, MI",62750,110
+40980,"Saginaw, MI",85160,170
+47664,"Warren-Troy-Farmington Hills, MI Metropolitan Division",1231590,6980
+20260,"Duluth, MN-WI",126020,260
+31860,"Mankato-North Mankato, MN",52390,80
+33460,"Minneapolis-St. Paul-Bloomington, MN-WI",1932310,9500
+40340,"Rochester, MN",114770,210
+41060,"St. Cloud, MN",104890,250
+16020,"Cape Girardeau, MO-IL",42620,90
+17860,"Columbia, MO",92910,180
+27620,"Jefferson City, MO",73950,350
+27900,"Joplin, MO",78040,120
+28140,"Kansas City, MO-KS",1055320,5190
+41140,"St. Joseph, MO-KS",53270,100
+41180,"St. Louis, MO-IL",1356630,5440
+44180,"Springfield, MO",204320,540
+25060,"Gulfport-Biloxi-Pascagoula, MS",150080,350
+25620,"Hattiesburg, MS",61210,160
+27140,"Jackson, MS",262680,1350
+13740,"Billings, MT",86350,320
+24500,"Great Falls, MT",35570,190
+33540,"Missoula, MT",59580,400
+11700,"Asheville, NC",191430,310
+15500,"Burlington, NC",60000,70
+16740,"Charlotte-Concord-Gastonia, NC-SC",1186840,3960
+20500,"Durham-Chapel Hill, NC",298540,960
+22180,"Fayetteville, NC",127420,220
+24140,"Goldsboro, NC",39150,40
+24660,"Greensboro-High Point, NC",363510,520
+24780,"Greenville, NC",74540,180
+25860,"Hickory-Lenoir-Morganton, NC",153900,160
+27340,"Jacksonville, NC",46070,100
+35100,"New Bern, NC",43930,110
+39580,"Raleigh, NC",606510,2780
+40580,"Rocky Mount, NC",55270,60
+48900,"Wilmington, NC",123730,280
+49180,"Winston-Salem, NC",263840,560
+13900,"Bismarck, ND",73020,360
+22020,"Fargo, ND-MN",137890,300
+24220,"Grand Forks, ND-MN",49370,110
+24260,"Grand Island, NE",38670,80
+30700,"Lincoln, NE",175310,630
+36540,"Omaha-Council Bluffs, NE-IA",486650,1640
+73050,"Dover-Durham, NH-ME",50670,90
+74950,"Manchester, NH",112670,530
+75404,"Nashua, NH-MA NECTA Division",132330,270
+76900,"Portsmouth, NH-ME",92360,270
+12100,"Atlantic City-Hammonton, NJ",125080,410
+15804,"Camden, NJ Metropolitan Division",528400,2640
+35084,"Newark, NJ-PA Metropolitan Division",1166990,8760
+36140,"Ocean City, NJ",38760,120
+45940,"Trenton, NJ",229450,2050
+47220,"Vineland-Bridgeton, NJ",58880,80
+10740,"Albuquerque, NM",381200,1780
+22140,"Farmington, NM",48610,70
+29740,"Las Cruces, NM",70940,160
+42140,"Santa Fe, NM",61340,450
+16180,"Carson City, NV",28100,170
+29820,"Las Vegas-Henderson-Paradise, NV",962720,4120
+39900,"Reno, NV",224130,700
+10580,"Albany-Schenectady-Troy, NY",448160,3340
+13780,"Binghamton, NY",100550,290
+15380,"Buffalo-Cheektowaga-Niagara Falls, NY",547750,2690
+20524,"Dutchess County-Putnam County, NY Metropolitan Division",138630,350
+21300,"Elmira, NY",34860,60
+24020,"Glens Falls, NY",52990,140
+27060,"Ithaca, NY",50120,80
+28740,"Kingston, NY",59230,130
+35004,"Nassau County-Suffolk County, NY Metropolitan Division",1303150,8350
+35614,"New York-Jersey City-White Plains, NY-NJ Metropolitan Division",6693930,59550
+40380,"Rochester, NY",510010,2170
+45060,"Syracuse, NY",302070,1090
+46540,"Utica-Rome, NY",124540,320
+48060,"Watertown-Fort Drum, NY",39490,70
+10420,"Akron, OH",328230,1170
+15940,"Canton-Massillon, OH",168230,410
+17140,"Cincinnati, OH-KY-IN",1056680,3870
+17460,"Cleveland-Elyria, OH",1029230,4540
+18140,"Columbus, OH",1038240,3690
+19380,"Dayton, OH",371610,880
+30620,"Lima, OH",49870,70
+31900,"Mansfield, OH",49970,90
+44220,"Springfield, OH",47910,
+45780,"Toledo, OH",296990,580
+49660,"Youngstown-Warren-Boardman, OH-PA",213630,450
+21420,"Enid, OK",25560,
+30020,"Lawton, OK",43190,60
+36420,"Oklahoma City, OK",603780,3700
+46140,"Tulsa, OK",427880,1690
+10540,"Albany, OR",42780,60
+13460,"Bend-Redmond, OR",78520,280
+18700,"Corvallis, OR",36240,50
+21660,"Eugene, OR",152110,550
+24420,"Grants Pass, OR",24810,
+32780,"Medford, OR",84240,210
+38900,"Portland-Vancouver-Hillsboro, OR-WA",1157060,4100
+41420,"Salem, OR",165560,700
+10900,"Allentown-Bethlehem-Easton, PA-NJ",358910,740
+11020,"Altoona, PA",57160,70
+14100,"Bloomsburg-Berwick, PA",42640,
+16540,"Chambersburg-Waynesboro, PA",56920,40
+20700,"East Stroudsburg, PA",55630,110
+21500,"Erie, PA",123710,200
+23900,"Gettysburg, PA",32880,40
+25420,"Harrisburg-Carlisle, PA",323720,1960
+27780,"Johnstown, PA",49120,60
+29540,"Lancaster, PA",241190,430
+30140,"Lebanon, PA",48870,80
+33874,"Montgomery County-Bucks County-Chester County, PA Metropolitan Division",1033420,4610
+37964,"Philadelphia, PA Metropolitan Division",904580,9520
+38300,"Pittsburgh, PA",1132950,5450
+39740,"Reading, PA",172860,410
+42540,"Scranton--Wilkes-Barre--Hazleton, PA",257730,530
+44300,"State College, PA",69300,140
+48700,"Williamsport, PA",50770,150
+49620,"York-Hanover, PA",180080,350
+10380,"Aguadilla-Isabela, PR",44190,
+11640,"Arecibo, PR",27710,40
+25020,"Guayama, PR",11600,
+32420,"Mayaguez, PR",29240,40
+38660,"Ponce, PR",60010,80
+41900,"San German, PR",18160,
+41980,"San Juan-Carolina-Caguas, PR",664280,2580
+77200,"Providence-Warwick, RI-MA",567620,1870
+16700,"Charleston-North Charleston, SC",336560,1570
+17900,"Columbia, SC",370160,1610
+22500,"Florence, SC",84850,160
+24860,"Greenville-Anderson-Mauldin, SC",401590,1140
+25940,"Hilton Head Island-Bluffton-Beaufort, SC",72700,210
+34820,"Myrtle Beach-Conway-North Myrtle Beach, SC-NC",157450,410
+43900,"Spartanburg, SC",149130,290
+44940,"Sumter, SC",37000,60
+39660,"Rapid City, SD",65680,
+43620,"Sioux Falls, SD",151480,270
+16860,"Chattanooga, TN-GA",241810,710
+17300,"Clarksville, TN-KY",83970,160
+17420,"Cleveland, TN",45690,60
+27180,"Jackson, TN",65040,120
+27740,"Johnson City, TN",77050,110
+28700,"Kingsport-Bristol-Bristol, TN-VA",116510,280
+28940,"Knoxville, TN",380260,1160
+32820,"Memphis, TN-MS-AR",617990,1880
+34100,"Morristown, TN",42710,50
+34980,"Nashville-Davidson--Murfreesboro--Franklin, TN",940810,2840
+10180,"Abilene, TX",64450,100
+11100,"Amarillo, TX",114490,300
+12420,"Austin-Round Rock, TX",996540,5620
+13140,"Beaumont-Port Arthur, TX",160260,470
+15180,"Brownsville-Harlingen, TX",139690,300
+17780,"College Station-Bryan, TX",111780,120
+18580,"Corpus Christi, TX",189030,690
+19124,"Dallas-Plano-Irving, TX Metropolitan Division",2491590,11630
+21340,"El Paso, TX",301590,760
+23104,"Fort Worth-Arlington, TX Metropolitan Division",993600,2290
+26420,"Houston-The Woodlands-Sugar Land, TX",2929400,12450
+28660,"Killeen-Temple, TX",138710,200
+29700,"Laredo, TX",97520,150
+30980,"Longview, TX",89270,200
+31180,"Lubbock, TX",142850,540
+32580,"McAllen-Edinburg-Mission, TX",254190,520
+33260,"Midland, TX",88270,
+36220,"Odessa, TX",68280,100
+41660,"San Angelo, TX",45990,100
+41700,"San Antonio-New Braunfels, TX",1003370,3560
+43300,"Sherman-Denison, TX",45050,90
+45500,"Texarkana, TX-AR",55800,90
+46340,"Tyler, TX",100780,370
+47020,"Victoria, TX",39880,60
+47380,"Waco, TX",116260,260
+48660,"Wichita Falls, TX",56640,80
+30860,"Logan, UT-ID",54570,140
+36260,"Ogden-Clearfield, UT",249250,490
+39340,"Provo-Orem, UT",229480,540
+41100,"St. George, UT",63190,220
+41620,"Salt Lake City, UT",695050,3400
+13980,"Blacksburg-Christiansburg-Radford, VA",69370,120
+16820,"Charlottesville, VA",111050,410
+25500,"Harrisonburg, VA",63440,100
+31340,"Lynchburg, VA",97940,180
+40060,"Richmond, VA",643860,3310
+40220,"Roanoke, VA",152640,560
+44420,"Staunton-Waynesboro, VA",47760,80
+47260,"Virginia Beach-Norfolk-Newport News, VA-NC",743960,2090
+49020,"Winchester, VA-WV",58160,90
+72400,"Burlington-South Burlington, VT",124030,560
+13380,"Bellingham, WA",85600,170
+14740,"Bremerton-Silverdale, WA",86700,130
+28420,"Kennewick-Richland, WA",111340,100
+31020,"Longview, WA",37100,60
+34580,"Mount Vernon-Anacortes, WA",46650,80
+36500,"Olympia-Tumwater, WA",109400,610
+42644,"Seattle-Bellevue-Everett, WA Metropolitan Division",1647350,7240
+44060,"Spokane-Spokane Valley, WA",232920,600
+45104,"Tacoma-Lakewood, WA Metropolitan Division",296810,760
+47460,"Walla Walla, WA",25260,40
+48300,"Wenatchee, WA",45710,80
+49420,"Yakima, WA",89640,150
+11540,"Appleton, WI",123460,210
+20740,"Eau Claire, WI",81980,110
+22540,"Fond du Lac, WI",45600,40
+24580,"Green Bay, WI",173030,250
+27500,"Janesville-Beloit, WI",64560,100
+29100,"La Crosse-Onalaska, WI-MN",73800,110
+31540,"Madison, WI",387300,1710
+33340,"Milwaukee-Waukesha-West Allis, WI",841550,3530
+36780,"Oshkosh-Neenah, WI",95240,160
+39540,"Racine, WI",74850,100
+43100,"Sheboygan, WI",57980,80
+48140,"Wausau, WI",70020,190
+13220,"Beckley, WV",42670,90
+16620,"Charleston, WV",111090,960
+26580,"Huntington-Ashland, WV-KY-OH",130770,280
+34060,"Morgantown, WV",64520,160
+37620,"Parkersburg-Vienna, WV",37160,90
+48260,"Weirton-Steubenville, WV-OH",37250,40
+48540,"Wheeling, WV-OH",61310,280
+16220,"Casper, WY",37590,110
+16940,"Cheyenne, WY",45310,290

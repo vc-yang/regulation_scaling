@@ -1,0 +1,251 @@
+NAICS,NAICS_TITLE,N,r
+113300,Logging,49250,690
+115100,Support Activities for Crop Production,344410,5770
+115200,Support Activities for Animal Production,30360,1400
+211100,Oil and Gas Extraction,135480,13300
+212100,Coal Mining,49650,1570
+212200,Metal Ore Mining,38100,1090
+212300,Nonmetallic Mineral Mining and Quarrying,94970,4490
+213100,Support Activities for Mining,272930,13400
+221100,"Electric Power Generation, Transmission and Distribution",389680,28260
+221200,Natural Gas Distribution,112420,7720
+221300,"Water, Sewage and Other Systems",50170,3440
+236100,Residential Building Construction,738920,70180
+236200,Nonresidential Building Construction,781050,103980
+237100,Utility System Construction,508770,30950
+237200,Land Subdivision,39770,8390
+237300,"Highway, Street, and Bridge Construction",337330,19100
+237900,Other Heavy and Civil Engineering Construction,111180,6710
+238100,"Foundation, Structure, and Building Exterior Contractors",878880,35530
+238200,Building Equipment Contractors,2060830,98090
+238300,Building Finishing Contractors,788730,32490
+238900,Other Specialty Trade Contractors,657640,29900
+311100,Animal Food Manufacturing,59920,3550
+311200,Grain and Oilseed Milling,60140,3270
+311300,Sugar and Confectionery Product Manufacturing,74920,3710
+311400,Fruit and Vegetable Preserving and Specialty Food Manufacturing,165480,6050
+311500,Dairy Product Manufacturing,140710,5850
+311600,Animal Slaughtering and Processing,505230,8570
+311700,Seafood Product Preparation and Packaging,32260,1020
+311800,Bakeries and Tortilla Manufacturing,310360,9890
+311900,Other Food Manufacturing,216500,10370
+312100,Beverage Manufacturing,244390,11910
+312200,Tobacco Manufacturing,12070,830
+313100,"Fiber, Yarn, and Thread Mills",28580,480
+313200,Fabric Mills,53780,1950
+313300,Textile and Fabric Finishing and Fabric Coating Mills,29510,1680
+314100,Textile Furnishings Mills,52770,1640
+314900,Other Textile Product Mills,63640,2840
+315100,Apparel Knitting Mills,10760,290
+315200,Cut and Sew Apparel Manufacturing,101010,4820
+315900,Apparel Accessories and Other Apparel Manufacturing,11230,500
+316100,Leather and Hide Tanning and Finishing,3740,110
+316200,Footwear Manufacturing,12820,700
+316900,Other Leather and Allied Product Manufacturing,11020,540
+321100,Sawmills and Wood Preservation,92270,3100
+321200,"Veneer, Plywood, and Engineered Wood Product Manufacturing",77470,2520
+321900,Other Wood Product Manufacturing,225670,7910
+322100,"Pulp, Paper, and Paperboard Mills",96770,4190
+322200,Converted Paper Product Manufacturing,269030,12540
+323100,Printing and Related Support Activities,444320,22790
+324100,Petroleum and Coal Products Manufacturing,112870,6350
+3250A1,"Chemical Manufacturing (3251, 3252, 3253, and 3259 only)",359220,25520
+3250A2,Chemical Manufacturing (3255 and 3256 only),168060,13580
+325400,Pharmaceutical and Medicine Manufacturing,287550,32410
+326100,Plastics Product Manufacturing,574280,28100
+326200,Rubber Product Manufacturing,134290,5580
+327000,Nonmetallic Mineral Product Manufacturing,409100,17920
+331100,Iron and Steel Mills and Ferroalloy Manufacturing,80580,3100
+331200,Steel Product Manufacturing from Purchased Steel,54340,2720
+331300,Alumina and Aluminum Production and Processing,56810,2020
+331400,Nonferrous Metal (except Aluminum) Production and Processing,57640,3180
+331500,Foundries,115890,4760
+3320A1,"Fabricated Metal Product Manufacturing (3321, 3322, 3325, 3326, and 3329 only)",463580,27300
+3320A2,Fabricated Metal Product Manufacturing (3323 and 3324 only),458720,23730
+332700,"Machine Shops; Turned Product; and Screw, Nut, and Bolt Manufacturing",348410,18840
+332800,"Coating, Engraving, Heat Treating, and Allied Activities",135460,7340
+3330A1,"Machinery Manufacturing (3331, 3332, 3334, and 3339 only)",698340,46150
+333300,Commercial and Service Industry Machinery Manufacturing,89280,7610
+333500,Metalworking Machinery Manufacturing,178880,10820
+333600,"Engine, Turbine, and Power Transmission Equipment Manufacturing",92660,5830
+334100,Computer and Peripheral Equipment Manufacturing,160920,17420
+334200,Communications Equipment Manufacturing,85060,9910
+334300,Audio and Video Equipment Manufacturing,18130,2500
+334400,Semiconductor and Other Electronic Component Manufacturing,360540,31710
+334500,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",400010,45120
+334600,Manufacturing and Reproducing Magnetic and Optical Media,12600,840
+335100,Electric Lighting Equipment Manufacturing,48700,3650
+335200,Household Appliance Manufacturing,61360,3050
+335300,Electrical Equipment Manufacturing,137050,9870
+335900,Other Electrical Equipment and Component Manufacturing,133910,9670
+336100,Motor Vehicle Manufacturing,217500,6030
+336200,Motor Vehicle Body and Trailer Manufacturing,147850,4800
+336300,Motor Vehicle Parts Manufacturing,588180,25230
+336400,Aerospace Product and Parts Manufacturing,478090,32180
+336500,Railroad Rolling Stock Manufacturing,22290,1040
+336600,Ship and Boat Building,134060,4820
+336900,Other Transportation Equipment Manufacturing,34050,2350
+3370A1,Furniture and Related Product Manufacturing (3371 and 3372 only),353690,14470
+337900,Other Furniture Related Product Manufacturing,34830,1440
+339100,Medical Equipment and Supplies Manufacturing,305400,22590
+339900,Other Miscellaneous Manufacturing,283040,18610
+4230A1,"Merchant Wholesalers, Durable Goods (4232, 4233, 4235, 4236, 4237, and 4239 only)",1325890,102500
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies Merchant Wholesalers,333670,20450
+423400,Professional and Commercial Equipment and Supplies Merchant Wholesalers,617880,55730
+423800,"Machinery, Equipment, and Supplies Merchant Wholesalers",654820,48130
+4240A1,"Merchant Wholesalers, Nondurable Goods (4244 and 4248 only)",945770,52760
+4240A2,"Merchant Wholesalers, Nondurable Goods (4242 and 4246 only)",329000,28890
+4240A3,"Merchant Wholesalers, Nondurable Goods (4241, 4247, and 4249 only)",541150,36160
+424300,"Apparel, Piece Goods, and Notions Merchant Wholesalers",147390,13140
+424500,Farm Product Raw Material Merchant Wholesalers,73050,4490
+425100,Wholesale Electronic Markets and Agents and Brokers,876980,68170
+441100,Automobile Dealers,1289250,67480
+441200,Other Motor Vehicle Dealers,153470,7700
+441300,"Automotive Parts, Accessories, and Tire Stores",553520,16310
+442100,Furniture Stores,222550,8510
+442200,Home Furnishings Stores,255460,8730
+443100,Electronics and Appliance Stores,508810,12580
+444100,Building Material and Supplies Dealers,1127330,29980
+444200,Lawn and Garden Equipment and Supplies Stores,161010,6030
+4450A1,Food and Beverage Stores (4451 and 4452 only),2926580,46750
+445300,"Beer, Wine, and Liquor Stores",156210,5430
+446100,Health and Personal Care Stores,1072640,28130
+447100,Gasoline Stations,927700,17530
+448100,Clothing Stores,1063750,23870
+448200,Shoe Stores,213120,5350
+448300,"Jewelry, Luggage, and Leather Goods Stores",137450,5430
+451100,"Sporting Goods, Hobby, and Musical Instrument Stores",537020,14810
+451200,Book Stores and News Dealers,82900,2870
+452000,General Merchandise Stores,3220360,39690
+4530A1,Miscellaneous Store Retailers (4532 and 4533 only),442420,12290
+453100,Florists,63910,1540
+453900,Other Miscellaneous Store Retailers,331400,13000
+454100,Electronic Shopping and Mail-Order Houses,391230,23960
+454200,Vending Machine Operators,39320,1580
+454300,Direct Selling Establishments,131740,8030
+481100,Scheduled Air Transportation,438550,7820
+481200,Nonscheduled Air Transportation,44010,2760
+482100,Rail Transportation,236330,12680
+483100,"Deep Sea, Coastal, and Great Lakes Water Transportation",36110,2040
+483200,Inland Water Transportation,26020,780
+484000,Truck Transportation,1447810,40680
+485100,Urban Transit Systems,47000,990
+485200,Interurban and Rural Bus Transportation,17690,240
+485300,Taxi and Limousine Service,80210,1870
+485400,School and Employee Bus Transportation,214880,2060
+485500,Charter Bus Industry,29940,700
+485900,Other Transit and Ground Passenger Transportation,106400,2410
+486100,Pipeline Transportation of Crude Oil,12070,850
+486200,Pipeline Transportation of Natural Gas,29070,2070
+486900,Other Pipeline Transportation,8120,540
+487100,"Scenic and Sightseeing Transportation, Land",14200,590
+487200,"Scenic and Sightseeing Transportation, Water",15890,620
+487900,"Scenic and Sightseeing Transportation, Other",3130,190
+488100,Support Activities for Air Transportation,206910,7210
+488200,Support Activities for Rail Transportation,32150,1280
+488300,Support Activities for Water Transportation,90860,3520
+488400,Support Activities for Road Transportation,100380,3130
+488500,Freight Transportation Arrangement,212580,18270
+488900,Other Support Activities for Transportation,31920,1240
+491100,Postal Service (federal government),641570,16590
+492100,Couriers and Express Delivery Services,595150,7660
+492200,Local Messengers and Local Delivery,67130,2120
+493100,Warehousing and Storage,1006320,28390
+511100,"Newspaper, Periodical, Book, and Directory Publishers",354480,27180
+511200,Software Publishers,367240,42970
+512100,Motion Picture and Video Industries,426900,17020
+512200,Sound Recording Industries,16780,1940
+515100,Radio and Television Broadcasting,216580,17500
+515200,Cable and Other Subscription Programming,53390,4290
+517000,Telecommunications,781400,36960
+518200,"Data Processing, Hosting, and Related Services",307140,31450
+519100,Other Information Services,276590,33250
+521100,Monetary Authorities-Central Bank,18020,2720
+5220A1,Credit Intermediation and Related Activities (5221 And 5223 only),1989850,173450
+522200,Nondepository Credit Intermediation,629680,47650
+523000,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",916310,90140
+524100,Insurance Carriers,1165480,106890
+524200,"Agencies, Brokerages, and Other Insurance Related Activities",1126500,68040
+525100,Insurance and Employee Benefit Funds,4410,430
+525900,Other Investment Pools and Funds,7140,1030
+531000,Real Estate,1574230,222070
+5320A1,"Rental and Leasing Services (5322, 5323, and 5324 only)",340100,20130
+532100,Automotive Equipment Rental and Leasing,210040,9100
+533100,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),22860,4370
+541100,Legal Services,1129910,27520
+541200,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",936350,69540
+541300,"Architectural, Engineering, and Related Services",1417440,126870
+541400,Specialized Design Services,140100,9830
+541500,Computer Systems Design and Related Services,2014750,228850
+541600,"Management, Scientific, and Technical Consulting Services",1368950,168060
+541700,Scientific Research and Development Services,647230,87380
+541800,"Advertising, Public Relations, and Related Services",495300,57910
+541900,"Other Professional, Scientific, and Technical Services",700240,31470
+551100,Management of Companies and Enterprises,2326030,445960
+561100,Office Administrative Services,492350,69880
+561200,Facilities Support Services,156840,4970
+561300,Employment Services,3592500,61870
+561400,Business Support Services,911950,32120
+561500,Travel Arrangement and Reservation Services,217540,14980
+561600,Investigation and Security Services,910470,15930
+561700,Services to Buildings and Dwellings,2110040,47360
+561900,Other Support Services,307580,15930
+562100,Waste Collection,172550,6210
+562200,Waste Treatment and Disposal,95290,6040
+562900,Remediation and Other Waste Management Services,141130,8690
+611100,Elementary and Secondary Schools,8477300,321750
+611200,Junior Colleges,736220,37370
+611300,"Colleges, Universities, and Professional Schools",3018580,220150
+611400,Business Schools and Computer and Management Training,70420,8070
+611500,Technical and Trade Schools,133770,11610
+611600,Other Schools and Instruction,428550,20600
+611700,Educational Support Services,177750,16760
+621100,Offices of Physicians,2547640,70070
+621200,Offices of Dentists,932040,5600
+621300,Offices of Other Health Practitioners,876010,19960
+621400,Outpatient Care Centers,880400,48000
+621500,Medical and Diagnostic Laboratories,266010,12780
+621600,Home Health Care Services,1396570,36630
+621900,Other Ambulatory Health Care Services,298580,14080
+622100,General Medical and Surgical Hospitals,5502540,193110
+622200,Psychiatric and Substance Abuse Hospitals,239380,8220
+622300,Specialty (except Psychiatric and Substance Abuse) Hospitals,259890,9320
+623100,Nursing Care Facilities (Skilled Nursing Facilities),1621570,41530
+623200,"Residential Intellectual and Developmental Disability, Mental Health, and Substance Abuse Facilities",626930,23430
+623300,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,912880,29610
+623900,Other Residential Care Facilities,163260,8590
+624100,Individual and Family Services,2303960,90350
+624200,"Community Food and Housing, and Emergency and Other Relief Services",167790,19440
+624300,Vocational Rehabilitation Services,330610,16700
+624400,Child Day Care Services,881990,46670
+711100,Performing Arts Companies,126540,7050
+711200,Spectator Sports,141740,7660
+711300,"Promoters of Performing Arts, Sports, and Similar Events",140310,7600
+711400,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",28430,1920
+711500,"Independent Artists, Writers, and Performers",51420,2310
+712100,"Museums, Historical Sites, and Similar Institutions",161560,12320
+713100,Amusement Parks and Arcades,198040,4160
+713200,Gambling Industries,249920,7700
+713900,Other Amusement and Recreation Industries,1272210,42130
+721100,Traveler Accommodation,1958130,82810
+721200,RV (Recreational Vehicle) Parks and Recreational Camps,56430,3810
+721300,Rooming and Boarding Houses,11800,590
+722300,Special Food Services,694570,20600
+722400,Drinking Places (Alcoholic Beverages),386780,9840
+722500,Restaurants and Other Eating Places,10509980,225700
+811100,Automotive Repair and Maintenance,919940,28080
+811200,Electronic and Precision Equipment Repair and Maintenance,103730,5700
+811300,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,202740,9710
+811400,Personal and Household Goods Repair and Maintenance,77270,2000
+812100,Personal Care Services,704420,7940
+812200,Death Care Services,136750,11010
+812300,Drycleaning and Laundry Services,299620,7160
+812900,Other Personal Services,325510,9110
+813100,Religious Organizations,193660,7280
+813200,Grantmaking and Giving Services,142420,24820
+813300,Social Advocacy Organizations,212280,27180
+813400,Civic and Social Organizations,387430,18910
+813900,"Business, Professional, Labor, Political, and Similar Organizations",436150,59490
+999100,Federal Executive Branch (OES Designation),2025540,175170
+999200,"State Government, excluding schools and hospitals (OES Designation)",2186120,125120
+999300,"Local Government, excluding schools and hospitals (OES Designation)",5450310,281600
