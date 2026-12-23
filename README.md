@@ -2,7 +2,7 @@
 This is the replication folder for Scaling Laws Govern Regulatory Costs from Genomes to Society
 
 
-"Data" folder contains data files analyzed for the scaling of regulators (except Korean companies)
+"Data" folder contains data files analyzed for the scaling of regulators (except Korean companies). The data here for Fedscope and IPEDS are after stored after processing and restructuring as they are more complex databases. Please refer to the folder "Process fedscope and ipeds raw data" for the raw data and code used to process and restructure the raw data
 
 "Scaling of regulators.ipynb" performs the analysis to extrapolate exponents and confidence intervals from these data. 
 
